@@ -2,7 +2,7 @@
 
 ### Mastering Python in 365 days, one video every day.
 
-A full year of daily Python, from your very first `print()` to AI projects, RAG systems and interview prep. Every day has a short video and the code from that video lives right here in this repo.
+A full year of daily Python, from your very first `print()` to AI projects, RAG systems and interview prep. Every day has a YouTube Short and the code from that video lives right here in this repo.
 
 [![YouTube](https://img.shields.io/badge/YouTube-%40AbdulHayyKhan1-red?logo=youtube)](https://www.youtube.com/@AbdulHayyKhan1)
 [![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)](https://www.python.org/)
@@ -28,7 +28,7 @@ A full year of daily Python, from your very first `print()` to AI projects, RAG 
 
 ## 📏 The Rules
 
-- One video every day for 365 days
+- One YouTube Short every day for 365 days
 - Every Sunday a mini project or quiz, no new concept
 - Every level ends with one boss project that combines the whole level
 - Code from every day is pushed here, one folder per day
@@ -49,7 +49,7 @@ No laptop? Use [Google Colab](https://colab.research.google.com/), same code, ze
 
 ## 🤝 Follow Along
 
-New video daily on [YouTube](https://www.youtube.com/@AbdulHayyKhan1). Star this repo to track the journey, and open any day folder to run that day's code yourself.
+New YouTube Short daily on [YouTube](https://www.youtube.com/@AbdulHayyKhan1). Star this repo to track the journey, and open any day folder to run that day's code yourself.
 
 ---
 
