@@ -6,7 +6,7 @@ A full year of daily Python, from your very first `print()` to AI projects, RAG 
 
 [![YouTube](https://img.shields.io/badge/YouTube-%40AbdulHayyKhan1-red?logo=youtube)](https://www.youtube.com/@AbdulHayyKhan1)
 [![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Days](https://img.shields.io/badge/Progress-Day%201%20of%20365-yellow)](#progress)
+[![Days](https://img.shields.io/badge/Progress-Day%202%20of%20365-yellow)](#progress)
 
 ▶️ **Watch the series:** [youtube.com/@AbdulHayyKhan1](https://www.youtube.com/@AbdulHayyKhan1)
 🌐 **By:** [Abdul Hayy Khan](https://abdulhayykhan.dev)
@@ -44,8 +44,9 @@ No laptop? Use [Google Colab](https://colab.research.google.com/), same code, ze
 ## 📈 Progress
 
 - [x] Day 1: Setup Python + Your First Program ([code](day-01/))
-- [ ] Day 2: Variables, Python Remembers Things
+- [x] Day 2: Variables, Python Remembers Things ([code](day-02/))
 - [ ] Day 3: Mini Project, Digital ID Card
+- [ ] Day 4: Data Types
 
 ## 🤝 Follow Along
 
